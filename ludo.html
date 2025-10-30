@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    body {
+      background-color: antiquewhite;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    table {
+      border-collapse: collapse;
+      box-shadow: 0 0 15px rgba(0,0,0,0.4);
+      border: 0.005px solid;
+    }
+
+    td {
+      width: 30px;
+      height: 30px;
+      border: 1px;
+    }
+
+    .red-house { background-color: red;}
+    .green-house { background-color: green;}
+    .blue-house { background-color: blue;}
+    .yellow-house { background-color: yellow;}
+
+    .centre { background-color: rgb(0, 0, 0);}
+
+    .path { background-color: white; border: 0.5px solid;}
+    .safe1 { background-color: red; border: 0.5px solid}
+    .safe2 { background-color: green; border: 0.5px solid}
+    .safe3 { background-color: blue; border: 0.5px solid}
+    .safe4 { background-color: yellow; border: 0.5px solid}
+  </style>
+</head>
+<body>
+  <table>
+    <tr>
+      <td class="red-house"></td>
+      <td class="red-house"></td>
+      <td class="red-house"></td>
+      <td class="red-house"></td>
+      <td class="red-house"></td>
+      <td class="red-house"></td>
+      <td class="path"></td>
+      <td class="path"></td>
+      <td class="path"></td>
+      <td class="green-house"></td>
+      <td class="green-house"></td>
+      <td class="green-house"></td>
+      <td class="green-house"></td>
+      <td class="green-house"></td>
+      <td class="green-house"></td>
+    </tr>
+
+    <tr>
+      <td class="red-house"></td>
+      <td class="red-house"></td>
+      <td class="red-house"></td>
+      <td class="red-house"></td>
+      <td class="red-house"></td>
+      <td class="red-house"></td>
+      <td class="path"></td>
+      <td class="safe2"></td>
+      <td class="safe2"></td>
+      <td class="green-house"></td>
+      <td class="green-house"></td>
+      <td class="green-house"></td>
+      <td class="green-house"></td>
+      <td class="green-house"></td>
+      <td class="green-house"></td>
+    </tr>
+
+    <tr>
+      <td class="red-house"></td>
+      <td class="red-house"></td>
+      <td class="red-house"></td>
+      <td class="red-house"></td>
+      <td class="red-house"></td>
+      <td class="red-house"></td>
+      <td class="path"></td>
+      <td class="safe2"></td>
+      <td class="path"></td>
+      <td class="green-house"></td>
+      <td class="green-house"></td>
+      <td class="green-house"></td>
+      <td class="green-house"></td>
+      <td class="green-house"></td>
+      <td class="green-house"></td>
+    </tr>
+
+    <tr>
+      <td class="red-house"></td>
+      <td class="red-house"></td>
+      <td class="red-house"></td>
+      <td class="red-house"></td>
+      <td class="red-house"></td>
+      <td class="red-house"></td>
+      <td class="path"></td>
+      <td class="safe2"></td>
+      <td class="path"></td>
+      <td class="green-house"></td>
+      <td class="green-house"></td>
+      <td class="green-house"></td>
+      <td class="green-house"></td>
+      <td class="green-house"></td>
+      <td class="green-house"></td>
+    </tr>
+
+    <tr>
+      <td class="red-house"></td>
+      <td class="red-house"></td>
+      <td class="red-house"></td>
+      <td class="red-house"></td>
+      <td class="red-house"></td>
+      <td class="red-house"></td>
+      <td class="path"></td>
+      <td class="safe2"></td>
+      <td class="path"></td>
+      <td class="green-house"></td>
+      <td class="green-house"></td>
+      <td class="green-house"></td>
+      <td class="green-house"></td>
+      <td class="green-house"></td>
+      <td class="green-house"></td>
+    </tr>
+
+    <tr>
+      <td class="red-house"></td>
+      <td class="red-house"></td>
+      <td class="red-house"></td>
+      <td class="red-house"></td>
+      <td class="red-house"></td>
+      <td class="red-house"></td>
+      <td class="path"></td>
+      <td class="safe2"></td>
+      <td class="path"></td>
+      <td class="green-house"></td>
+      <td class="green-house"></td>
+      <td class="green-house"></td>
+      <td class="green-house"></td>
+      <td class="green-house"></td>
+      <td class="green-house"></td>
+    </tr>
+    
+    <tr>
+      <td class="path"></td>
+      <td class="safe1"></td>
+      <td class="path"></td>
+      <td class="path"></td>
+      <td class="path"></td>
+      <td class="path"></td>
+      <td class="centre"></td>
+      <td class="centre"></td>
+      <td class="centre"></td>
+      <td class="path"></td>
+      <td class="path"></td>
+      <td class="path"></td>
+      <td class="path"></td>
+      <td class="path"></td>
+      <td class="path"></td>
+    </tr>
+
+    <tr>
+      <td class="path"></td>
+      <td class="safe1"></td>
+      <td class="safe1"></td>
+      <td class="safe1"></td>
+      <td class="safe1"></td>
+      <td class="safe1"></td>
+      <td class="centre"></td>
+      <td class="centre"></td>
+      <td class="centre"></td>
+      <td class="safe4"></td>
+      <td class="safe4"></td>
+      <td class="safe4"></td>
+      <td class="safe4"></td>
+      <td class="safe4"></td>
+      <td class="path"></td>
+    </tr>
+
+    <tr>
+      <td class="path"></td>
+      <td class="path"></td>
+      <td class="path"></td>
+      <td class="path"></td>
+      <td class="path"></td>
+      <td class="path"></td>
+      <td class="centre"></td>
+      <td class="centre"></td>
+      <td class="centre"></td>
+      <td class="path"></td>
+      <td class="path"></td>
+      <td class="path"></td>
+      <td class="path"></td>
+      <td class="safe4"></td>
+      <td class="path"></td>
+    </tr>
+
+    <tr>
+      <td class="blue-house"></td>
+      <td class="blue-house"></td>
+      <td class="blue-house"></td>
+      <td class="blue-house"></td>
+      <td class="blue-house"></td>
+      <td class="blue-house"></td>
+      <td class="path"></td>
+      <td class="safe3"></td>
+      <td class="path"></td>
+      <td class="yellow-house"></td>
+      <td class="yellow-house"></td>
+      <td class="yellow-house"></td>
+      <td class="yellow-house"></td>
+      <td class="yellow-house"></td>
+      <td class="yellow-house"></td>
+    </tr>
+
+    <tr>
+      <td class="blue-house"></td>
+      <td class="blue-house"></td>
+      <td class="blue-house"></td>
+      <td class="blue-house"></td>
+      <td class="blue-house"></td>
+      <td class="blue-house"></td>
+      <td class="path"></td>
+      <td class="safe3"></td>
+      <td class="path"></td>
+      <td class="yellow-house"></td>
+      <td class="yellow-house"></td>
+      <td class="yellow-house"></td>
+      <td class="yellow-house"></td>
+      <td class="yellow-house"></td>
+      <td class="yellow-house"></td>
+    </tr>
+
+    <tr>
+      <td class="blue-house"></td>
+      <td class="blue-house"></td>
+      <td class="blue-house"></td>
+      <td class="blue-house"></td>
+      <td class="blue-house"></td>
+      <td class="blue-house"></td>
+      <td class="path"></td>
+      <td class="safe3"></td>
+      <td class="path"></td>
+      <td class="yellow-house"></td>
+      <td class="yellow-house"></td>
+      <td class="yellow-house"></td>
+      <td class="yellow-house"></td>
+      <td class="yellow-house"></td>
+      <td class="yellow-house"></td>
+    </tr>
+
+    <tr>
+      <td class="blue-house"></td>
+      <td class="blue-house"></td>
+      <td class="blue-house"></td>
+      <td class="blue-house"></td>
+      <td class="blue-house"></td>
+      <td class="blue-house"></td>
+      <td class="path"></td>
+      <td class="safe3"></td>
+      <td class="path"></td>
+      <td class="yellow-house"></td>
+      <td class="yellow-house"></td>
+      <td class="yellow-house"></td>
+      <td class="yellow-house"></td>
+      <td class="yellow-house"></td>
+      <td class="yellow-house"></td>
+    </tr>
+
+    <tr>
+      <td class="blue-house"></td>
+      <td class="blue-house"></td>
+      <td class="blue-house"></td>
+      <td class="blue-house"></td>
+      <td class="blue-house"></td>
+      <td class="blue-house"></td>
+      <td class="safe3"></td>
+      <td class="safe3"></td>
+      <td class="path"></td>
+      <td class="yellow-house"></td>
+      <td class="yellow-house"></td>
+      <td class="yellow-house"></td>
+      <td class="yellow-house"></td>
+      <td class="yellow-house"></td>
+      <td class="yellow-house"></td>
+    </tr>
+
+    <tr>
+      <td class="blue-house"></td>
+      <td class="blue-house"></td>
+      <td class="blue-house"></td>
+      <td class="blue-house"></td>
+      <td class="blue-house"></td>
+      <td class="blue-house"></td>
+      <td class="path"></td>
+      <td class="path"></td>
+      <td class="path"></td>
+      <td class="yellow-house"></td>
+      <td class="yellow-house"></td>
+      <td class="yellow-house"></td>
+      <td class="yellow-house"></td>
+      <td class="yellow-house"></td>
+      <td class="yellow-house"></td>
+    </tr>
+  </table>
+</body>
+</html>
